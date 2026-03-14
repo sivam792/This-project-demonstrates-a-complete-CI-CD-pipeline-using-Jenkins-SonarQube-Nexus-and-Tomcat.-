@@ -1,2 +1,18 @@
 # Architecture
-Developer→ GitHub → Jenkins Pipeline → SonarQube → Maven Build → Nexus → Tomcat Deployment
+Developer
+   │
+   ▼
+GitHub Repository
+   │
+   ▼
+Jenkins Pipeline
+   │
+   ├── SonarQube Scan
+   │
+   ├── Maven Build
+   │
+   ▼
+Nexus Repository
+   │
+   ▼
+Tomcat Server
